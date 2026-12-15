@@ -1,0 +1,17 @@
+snapshots/
+working/
+tools/
+ghidra-projects/
+recovered/
+logs/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Local workspace and research materials
+/ArcLocal/
+/checkpoints/
+/evidence/
+/reports/
+/README.md
+/scripts/arc_local_evidence.py
